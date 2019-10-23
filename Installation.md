@@ -25,7 +25,7 @@
 ```
 
 
-## Setup the Database
+## Setup the database
 
 ### Option 1) MySQL
 
