@@ -1,4 +1,4 @@
-# Description
+## About
 RescueApp will allow you to organise, coordinate and document a search. It will incorporate tools for analysis and support for decision making, allowing several people with different rights to work in the same search simultaneously based on their profile. At the same time it will allow you to have multiple active searches and work in several of them simultaneously in different places on the territory. 
 
 The application will incorporate GIS tools as much of the information to process is geospatial and when viewing many of the data it does about cartography.
