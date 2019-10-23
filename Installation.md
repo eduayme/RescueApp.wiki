@@ -1,5 +1,3 @@
-# Installation
-
 ## Install dependencies
 
 1) [Install Composer 1.8](https://getcomposer.org/download)
