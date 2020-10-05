@@ -1,42 +1,44 @@
-## Install dependencies
+## 1. Install dependencies
 
-1) [Install Composer 1.8](https://getcomposer.org/download)
+1.1) [Install Composer 1.8](https://getcomposer.org/download)
 
-2) [Install PHP 7.3.5](https://www.php.net/downloads.php)
+1.2) [Install PHP 7.3.5](https://www.php.net/downloads.php)
 
-3) [Install Laravel 5.8](https://laravel.com/docs/5.8/installation)
+1.3) [Install Laravel 5.8](https://laravel.com/docs/5.8/installation)
+
+1.4) [Install LaRecipe 2.2](https://larecipe.binarytorch.com.my/docs/2.2/installation)
 
 
-## Setup the project
+## 2. Setup the project
 
-4) Clone this repository
+2.1) Clone this repository
 ```
 > git clone git@github.com:eduayme/RescueApp.git
 ```
 
-5) Create new file `.env` inside the project folder with the same content as `.env.example`
+2.2) Create new file `.env` inside the project folder with the same content as `.env.example`
 ```
 > cp .env.example .env
 ```
 
-6) Open terminal inside the project folder and run
+2.3) Open terminal inside the project folder and run
 ```
 > composer update --no-scripts
 ```
 
 
-## Setup the database
+## 3. Setup the database
 
-### Option 1) MySQL
+### Option a) MySQL
 
-7) [Install MySQL 5.7](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/)
+3.a.1) [Install MySQL 5.7](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/)
 
-8) Create the database `aplicatiu_bombers` in mysql
+3.a.2) Create the database `aplicatiu_bombers` in mysql
 ```
 mysql> CREATE DATABASE aplicatiu_bombers;
 ```
 
-9) Change mysql credentials in `.env`
+3.a.3) Change mysql credentials in `.env`
 ```
 DB_CONNECTION = mysql
 DB_HOST       = 127.0.0.1
@@ -46,16 +48,16 @@ DB_USERNAME   = mysql_username
 DB_PASSWORD   = mysql_password
 ```
 
-### Option 2) PostgreSQL
+### Option b) PostgreSQL
 
-7) [Install PostgreSQL 12.0](https://www.postgresql.org/download/)
+3.b.1) [Install PostgreSQL 12.0](https://www.postgresql.org/download/)
 
-8) Create the database `aplicatiu_bombers` in postgresql
+3.b.2) Create the database `aplicatiu_bombers` in postgresql
 ```
 postgresql> CREATE DATABASE aplicatiu_bombers;
 ```
 
-9) Change postgresql credentials in `.env`
+3.b.3) Change postgresql credentials in `.env`
 ```
 DB_CONNECTION = pgsql
 DB_HOST       = 127.0.0.1
@@ -65,17 +67,17 @@ DB_USERNAME   = postgresql_username
 DB_PASSWORD   = postgresql_password
 ```
 
-## Setup EMAIL configuration
+## 4. Setup EMAIL configuration
 
-### Option 1) Gmail via SMTP
+### Option a) Gmail via SMTP
 
-10) Create a gmail account
+4.a.1) Create a gmail account
 
-11) [Go to the account security settings](https://myaccount.google.com/security?pli=1#connectedapps)
+4.a.2) [Go to the account security settings](https://myaccount.google.com/security?pli=1#connectedapps)
 
-12) Active the ```Allow less secure app``` option
+4.a.3) Active the ```Allow less secure app``` option
 
-13) Change email credentials in `.env`
+4.a.4) Change email credentials in `.env`
 ```
 MAIL_DRIVER      = smtp
 MAIL_HOST        = smtp.gmail.com
@@ -85,33 +87,33 @@ MAIL_PASSWORD    = gmail_password
 MAIL_ENCRYPTION  = tls
 ```
 
-## Run the app
+## 5. Run the app
 
-14) Open a terminal inside the project folder and migrate the database
+5.1) Open a terminal inside the project folder and migrate the database
 ```
 > php artisan migrate
 ```
 
-15) Run the application
+5.2) Run the application
 ```
 > php artisan serve
 ```
 
-16) Open a browser and go to the url `127.0.0.1:8000` or `localhost:8000`
+5.3) Open a browser and go to the url `127.0.0.1:8000` or `localhost:8000`
 
-17) RescueApp is running! :)
+5.4) RescueApp is running! :)
 
 
-## Configuration for the server
+## 6. Configuration for the server
 Installation example on subdomain RescueApp.mysite.com 
 
-### Option 1) Apache2
+### Option a) Apache2
 
-18) [Download Apache2](https://help.ubuntu.com/lts/serverguide/httpd.html#Installation)
+6.a.1) [Download Apache2](https://help.ubuntu.com/lts/serverguide/httpd.html#Installation)
 
-19) Configure the DNS "A" records for your subdomain as required by your provider
+6.a.2) Configure the DNS "A" records for your subdomain as required by your provider
 
-20) Configure /etc/apache2/sites-enabled/RescueApp.conf adapting the code to your needs: ServeName, DocumentRoot, ssl parameters(we used Letsencrypt), etc.. Example:
+6.a.3) Configure /etc/apache2/sites-enabled/RescueApp.conf adapting the code to your needs: ServeName, DocumentRoot, ssl parameters(we used Letsencrypt), etc.. Example:
 ```
 <VirtualHost *:80>
         ServerName RescueApp.mysite.com 
