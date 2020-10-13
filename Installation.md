@@ -6,8 +6,6 @@
 
 1.3) [Install Laravel 5.8](https://laravel.com/docs/5.8/installation)
 
-1.4) [Install LaRecipe 2.2](https://larecipe.binarytorch.com.my/docs/2.2/installation)
-
 
 ## 2. Setup the project
 
